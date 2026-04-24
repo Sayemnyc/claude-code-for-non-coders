@@ -1,0 +1,14 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Claude Code for Non-Coders</title>
+  <desc id="desc">Warm cream and terracotta banner for a beginner friendly Claude Code playbook.</desc>
+  <rect width="1200" height="300" fill="#FFF7ED"/>
+  <rect x="32" y="32" width="1136" height="236" rx="20" fill="#F7E3CF" stroke="#C96F4A" stroke-width="4"/>
+  <circle cx="1018" cy="88" r="48" fill="#D9855B"/>
+  <circle cx="1088" cy="168" r="74" fill="#8FAE8B" opacity="0.8"/>
+  <rect x="78" y="78" width="86" height="86" rx="18" fill="#2F2A26"/>
+  <path d="M104 121H139" stroke="#FFF7ED" stroke-width="8" stroke-linecap="round"/>
+  <path d="M121 104L139 121L121 138" stroke="#FFF7ED" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="195" y="124" fill="#2F2A26" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700">Claude Code for Non-Coders</text>
+  <text x="198" y="174" fill="#5F5048" font-family="Arial, Helvetica, sans-serif" font-size="25">Nine real workflows for people who do not identify as programmers.</text>
+  <text x="198" y="214" fill="#8A4A32" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Written by Sayem Islam, a restaurant operator turned builder.</text>
+</svg>
